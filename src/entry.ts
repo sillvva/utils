@@ -4,6 +4,7 @@ export * from "./deepEqual";
 export * from "./predicates";
 export * from "./jsObjectNotation";
 export * from "./omit";
+export * from "./pick";
 export * from "./slugify";
 export * from "./sorter";
 export * from "./substrCount";

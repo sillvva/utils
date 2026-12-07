@@ -19,6 +19,7 @@ npm install @sillvva/utils
     - [deepEqual](#deepequal)
     - [JS Object Notation](#js-object-notation)
     - [Omit](#omit)
+    - [Pick](#pick)
     - [Slugify](#slugify)
     - [Sorter](#sorter)
     - [Substring Count](#substring-count)
@@ -127,6 +128,16 @@ type User = { id: number; name: string; email: string };
 const u: User = { id: 1, name: "Jane", email: "jane@example.com" };
 const withoutEmail = omit(u, ["email"] as const);
 // withoutEmail is typed as { id: number; name: string }
+```
+
+### Pick
+
+```typescript
+import { pick } from "@sillvva/utils";
+
+const user = { id: 1, name: "Jane", email: "jane@example.com" };
+const partial = pick(user, ["id", "name"]);
+console.log(partial); // { id: 1, name: "Jane" }
 ```
 
 ### Slugify
